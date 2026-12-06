@@ -1,0 +1,5 @@
+body { margin: 0; background: #14213D; color: #f4f4f4; font: 17px/1.6 system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+h1 { color: #FFD60A; margin-top: 0; }
+h2 { color: #FFD60A; font-size: 1.15em; margin-top: 2em; }
+a { color: #FFD60A; }
